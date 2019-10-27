@@ -13,7 +13,7 @@
 * Root directory
 * echo
 
-**## File Manipulation **
+**## File Manipulation ## **
 * Nano
 * Mv command to rename files
 * Chmod
@@ -28,7 +28,7 @@
 * f
 * .. / and ./ AND /
 
-**## Some info on Unix OS**
+**## Some info on Unix OS ##**
 * Mac OSX (other examples)
 * Brief history 
 * Linux Distributions /their functions

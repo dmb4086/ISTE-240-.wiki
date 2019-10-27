@@ -13,7 +13,7 @@
 * Root directory
 * echo
 
-**## File Manipulation ## **
+**## File Manipulation **
 * Nano
 * Mv command to rename files
 * Chmod

@@ -20,7 +20,8 @@
 * Touch 
 * Permissions
 * chown
-* Directories
+
+**## Directories**
 * Mkdir
 * Rmdir
 * Cd

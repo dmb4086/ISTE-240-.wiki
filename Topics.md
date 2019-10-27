@@ -1,4 +1,5 @@
 **## TOPICS:##**
+
 **## Intro commands:##**
 * Choosing terminal (MacOS terminal, mobile xterm, etc)
 * Pwd

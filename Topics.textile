@@ -1,5 +1,7 @@
 **## TOPICS:##**
 
+BEFORE: SETUP
+
 **## Intro commands:##**
 * Choosing terminal (MacOS terminal, mobile xterm, etc)
 * Pwd
